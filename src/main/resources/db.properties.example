@@ -1,0 +1,5 @@
+# Скопируйте этот файл в db.properties (в этой же папке) и впишите свой пароль MySQL.
+# Файл db.properties НЕ загружается в GitHub — он указан в .gitignore.
+db.url=jdbc:mysql://localhost:3306/wardrop_store?useUnicode=true&characterEncoding=UTF-8
+db.user=root
+db.password=ВАШ_ПАРОЛЬ
