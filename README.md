@@ -93,6 +93,8 @@ src/main/java/kz/wardrop
    ```
    mysql -u root -p < sql/wardrop_store.sql
    ```
+   Скрипт создаёт базу с нуля и сразу заполняет её: 18 пользователей, 79 товаров, 50 заказов, 37 платежей. Данные вымышленные. **Внимание:** повторный запуск удаляет старую базу `wardrop_store`.
+   Если база уже есть и её нужно только дополнить, выполните `sql/demo_data.sql`.
 3. Скопировать `src/main/resources/db.properties.example` → `src/main/resources/db.properties` и вписать **свой** пароль от MySQL.
 4. Открыть папку проекта в IntelliJ IDEA → Maven загрузит библиотеки (MySQL Connector/J, FlatLaf).
 5. Запустить `kz.wardrop.Main`.
@@ -104,6 +106,7 @@ src/main/java/kz/wardrop
 | `admin` | `admin123` | Администратор |
 | `aigerim` | `aigerim123` | Покупатель |
 | `daniyar` | `daniyar123` | Покупатель |
+| `aruzhan` (и другие демо-покупатели) | `demo1234` | Покупатель с историей заказов |
 
 Это учебные пароли для проверки; в базе они хранятся только в виде хэша.
 

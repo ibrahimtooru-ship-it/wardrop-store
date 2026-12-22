@@ -65,7 +65,7 @@ public class LoginFrame extends JFrame {
         JPanel stripe = new JPanel();
         stripe.setBackground(AppStyle.YELLOW);
         stripe.setMaximumSize(new Dimension(56, 5));
-        JLabel text = AppStyle.label("<html><body style='width:280px'>Магазин уличной одежды: каталог, корзина, "
+        JLabel text = AppStyle.label("<html><body style='width:210px'>Магазин уличной одежды: каталог, корзина, "
                 + "заказы и оплата. Данные хранятся в MySQL.</body></html>", AppStyle.bodyFont(), AppStyle.SIDEBAR_TEXT);
         JLabel demo = AppStyle.label("<html><body style='width:280px'><b>Демо-доступ</b><br>"
                 + "покупатель: aigerim / aigerim123<br>администратор: admin / admin123</body></html>",
