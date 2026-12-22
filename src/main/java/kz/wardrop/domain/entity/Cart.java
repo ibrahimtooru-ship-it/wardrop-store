@@ -13,6 +13,7 @@ import java.util.List;
  * Новое: корзина — субъект паттерна Observer и оповещает слушателей (окно, счётчик в меню).
  */
 public class Cart {
+    // Композиция: позиции создаются внутри корзины (addItem) и живут только в ней
     private final List<CartItem> items = new ArrayList<>();
     private final List<CartListener> listeners = new ArrayList<>();
 

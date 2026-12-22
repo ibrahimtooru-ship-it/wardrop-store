@@ -10,6 +10,7 @@ public class Order {
     private int id;
     // Ассоциация: заказ знает, какой покупатель его сделал
     private final Customer customer;
+    // Агрегация: заказ состоит из позиций, переданных ему из корзины
     private final List<CartItem> items;
     // Композиция: OrderDetails создаётся внутри заказа
     private final OrderDetails details;

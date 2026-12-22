@@ -65,6 +65,7 @@ public class OrderService {
             throw new StoreException("Заказ №" + order.getId() + " нельзя оплатить (статус: "
                     + order.getStatus().getTitle() + ").");
         }
+        // Зависимость: Payment нужен только внутри этого метода (локальная переменная)
         Payment payment = new Payment(order.getTotal(), method, cardNumber);
         payment.process();
         repository.savePayment(order, payment);

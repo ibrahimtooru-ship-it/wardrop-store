@@ -2,6 +2,7 @@ package kz.wardrop.domain.entity;
 
 /** Позиция корзины или заказа (из первого проекта). */
 public class CartItem {
+    // Агрегация: позиция ссылается на товар, но товар существует и без неё (он лежит в каталоге)
     private final Product product;
     private int quantity;
     private final double price;
